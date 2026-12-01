@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tech Solutions: assistência técnica de computadores e notebooks. Solicite um orçamento.">
+  <title>Tech Solutions | Assistência Técnica</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Tech Solutions - Página inicial">
+      <span class="logo-mark" aria-hidden="true">T<span>S</span></span>
+      <span class="brand-text"><strong>TECH <span>SOLUTIONS</span></strong><small>ASSISTÊNCIA TÉCNICA</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
+    <nav id="menu" aria-label="Navegação principal">
+      <a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre nós</a><a href="#orcamento">Orçamento</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ASSISTÊNCIA TÉCNICA ESPECIALIZADA</p>
+        <h1>Seu computador em <span>boas mãos.</span></h1>
+        <p>A Tech Solutions oferece soluções e assistência técnica de computadores e notebooks, trabalhando para identificar problemas, realizar reparos e melhorar o desempenho dos equipamentos.</p>
+        <p>Conte com nossos serviços de formatação, remoção de vírus, instalação de programas, upgrades de hardware e manutenção preventiva.</p>
+        <a class="button button-primary" href="#orcamento">Solicitar orçamento</a>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="section-heading"><p class="eyebrow">O QUE FAZEMOS</p><h2>Nossos serviços</h2><p>Oferecemos soluções completas para cuidar do seu computador, desde manutenção até melhorias de desempenho.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon" aria-hidden="true">⌘</div><h3>Formatação de computadores</h3><p>Reinstalação e configuração do sistema para recuperar desempenho e organização.</p></article>
+        <article class="service-card"><div class="service-icon" aria-hidden="true">盾</div><h3>Remoção de vírus e malwares</h3><p>Identificação e remoção de ameaças que comprometem seu equipamento.</p></article>
+        <article class="service-card"><div class="service-icon" aria-hidden="true">⚙</div><h3>Instalação de programas</h3><p>Instalação e configuração de softwares e sistemas necessários ao seu uso.</p></article>
+        <article class="service-card"><div class="service-icon" aria-hidden="true">⬆</div><h3>Upgrade de hardware</h3><p>Melhoria de componentes para ampliar velocidade, capacidade e desempenho.</p></article>
+        <article class="service-card"><div class="service-icon" aria-hidden="true">♧</div><h3>Manutenção preventiva</h3><p>Limpeza e cuidados para ajudar a evitar falhas e prolongar a vida útil.</p></article>
+        <article class="service-card"><div class="service-icon" aria-hidden="true">🔧</div><h3>Manutenção corretiva e reparos</h3><p>Diagnóstico e solução de problemas técnicos em computadores e notebooks.</p></article>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="orcamento">
+      <div class="quote-wrap">
+        <div class="quote-intro"><p class="eyebrow">FALE COM A GENTE</p><h2>Solicite seu orçamento</h2><p>Preencha seus dados para que possamos entender melhor sua necessidade. Conte o que está acontecendo com seu equipamento.</p><ul><li>Atendimento com clareza</li><li>Diagnóstico da sua necessidade</li><li>Contato para acompanhamento</li></ul></div>
+        <form id="quote-form" action="http://127.0.0.1:5000/api/solicitacoes" method="post">
+          <div class="field"><label for="nome">Nome completo <span aria-hidden="true">*</span></label><input id="nome" name="nome" autocomplete="name" required minlength="2" placeholder="Digite seu nome"></div>
+          <div class="field"><label for="telefone">Telefone <span aria-hidden="true">*</span></label><input id="telefone" name="telefone" type="tel" autocomplete="tel" required placeholder="(00) 00000-0000"></div>
+          <div class="field"><label for="email">E-mail <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="Digite seu e-mail"></div>
+          <div class="field"><label for="equipamento">Tipo de equipamento <span aria-hidden="true">*</span></label><select id="equipamento" name="equipamento" required><option value="">Selecione o equipamento</option><option>Computador desktop</option><option>Notebook</option><option>Outro</option></select></div>
+          <div class="field"><label for="problema">Descreva o problema <span aria-hidden="true">*</span></label><textarea id="problema" name="problema" required minlength="10" rows="5" placeholder="Conte o que está acontecendo com seu equipamento..."></textarea></div>
+          <button class="button button-primary submit-button" type="submit">Enviar solicitação</button>
+          <p class="privacy-note">Seus dados serão utilizados somente para atendimento da solicitação, conforme os princípios da LGPD.</p>
+          <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre"><div class="about-content"><p class="eyebrow">TECNOLOGIA, CONFIANÇA E QUALIDADE</p><h2>Sobre nós</h2><h3>Tecnologia, confiança e qualidade para cuidar do seu computador.</h3><p>A Tech Solutions é uma empresa especializada em assistência técnica de computadores e notebooks, dedicada a oferecer soluções práticas e eficientes para quem precisa manter seus equipamentos em perfeito funcionamento.</p><p>Nosso objetivo é facilitar a vida dos clientes por meio de serviços de qualidade, como formatação de computadores, remoção de vírus, instalação de programas, upgrades de hardware e manutenção preventiva.</p><p>Trabalhamos com atenção às necessidades de cada cliente, buscando identificar os problemas e indicar as melhores soluções para cada situação. Acreditamos que um bom atendimento, aliado à qualidade dos serviços, é essencial para construir relações de confiança.</p><p>Na Tech Solutions, cuidamos da sua tecnologia para que você possa aproveitar o melhor desempenho dos seus equipamentos com mais tranquilidade e segurança.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#inicio"><span class="logo-mark" aria-hidden="true">T<span>S</span></span><span class="brand-text"><strong>TECH <span>SOLUTIONS</span></strong><small>ASSISTÊNCIA TÉCNICA</small></span></a><p>© <span id="year"></span> Tech Solutions. Todos os direitos reservados.</p><a href="#inicio">Voltar ao início ↑</a></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
